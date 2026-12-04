@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#cadac4"/>
+<g fill="#233333" font-family="Arial,sans-serif">
+<g transform="rotate(-4 400 250)">
+<rect x="134" y="151" width="548" height="254" rx="10" fill="#b69c76"/><rect x="119" y="132" width="548" height="255" rx="9" fill="#f5f5eb" stroke="#0f3b35" stroke-width="4"/>
+<path d="M128 131l31-57h469l32 57z" fill="#0f3b35" stroke="#0f3b35" stroke-width="4"/><path d="M200 75l-21 56h64l15-56zm122 0-8 56h62l2-56zm120 0 5 56h63l-12-56zm118 0 16 56h62l-23-56z" fill="#f3e5bb"/>
+<text x="159" y="203" font-family="Georgia,serif" font-size="43">Farm to Table</text>
+<g stroke="#785337" stroke-width="3"><ellipse cx="225" cy="273" rx="48" ry="41" fill="#d96941"/><ellipse cx="291" cy="277" rx="40" ry="38" fill="#e98c54"/></g><path d="M202 243l20 4 9-19 5 20 17-3-23 12z" fill="#436447"/>
+<g fill="#688550"><ellipse cx="439" cy="267" rx="25" ry="51" transform="rotate(-28 439 267)"/><ellipse cx="485" cy="269" rx="28" ry="48" transform="rotate(26 485 269)"/><ellipse cx="540" cy="269" rx="24" ry="43" transform="rotate(38 540 269)"/></g>
+<path d="M156 295h454l-10 56H166z" fill="#c9975f" stroke="#735638" stroke-width="4"/><path d="M166 321h433" stroke="#91683d" stroke-width="4"/></g>
+</g>
+</svg>

@@ -4,13 +4,15 @@ const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
 
 const progress = document.querySelector('.scroll-progress span');
-const updateProgress = () => {
+const siteHeader = document.querySelector('.site-header');
+const updateScrollState = () => {
+  siteHeader?.classList.toggle('is-scrolled', window.scrollY > 0);
   if (!progress) return;
   const scrollable = document.documentElement.scrollHeight - window.innerHeight;
   progress.style.width = `${scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0}%`;
 };
-window.addEventListener('scroll', updateProgress, { passive: true });
-updateProgress();
+window.addEventListener('scroll', updateScrollState, { passive: true });
+updateScrollState();
 
 const revealNodes = document.querySelectorAll('.reveal');
 if (prefersReducedMotion || !('IntersectionObserver' in window)) {

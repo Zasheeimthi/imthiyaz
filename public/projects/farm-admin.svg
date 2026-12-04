@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#cfdbab"/>
+<g transform="rotate(-4 400 250)" stroke="#263f30" stroke-width="3">
+<rect x="83" y="77" width="630" height="360" rx="15" fill="#91a376" stroke="none"/>
+<rect x="72" y="65" width="630" height="360" rx="15" fill="#faf5df"/>
+<path d="M72 133H702"/><circle cx="115" cy="99" r="18" fill="#d7df98"/>
+<path d="M106 106q-7-21 17-22-1 20-17 22z" fill="#527453"/>
+<g font-family="Arial,sans-serif" fill="#263f30" stroke="none"><text x="147" y="109" font-size="28" font-weight="bold">Farm to Table</text><text x="105" y="194" font-size="37" font-family="Georgia,serif">Order journey</text></g>
+<path d="M135 243H630" stroke-dasharray="5 7"/>
+<g fill="#e2aa66"><circle cx="138" cy="243" r="12"/><circle cx="365" cy="243" r="12"/><circle cx="607" cy="243" r="12"/></g>
+<g font-family="Arial,sans-serif" font-size="20" fill="#263f30" stroke="none"><text x="102" y="291">Confirmed</text><text x="327" y="291">Prepare</text><text x="570" y="291">Deliver</text></g>
+<path d="M106 329H430m-324 20h230m-230 20h283" opacity=".35"/>
+</g><g transform="translate(545 316) rotate(7)"><g fill="#56875c" stroke="#294c37" stroke-width="3"><ellipse cx="44" cy="28" rx="23" ry="43" transform="rotate(-29 44 28)"/><ellipse cx="90" cy="23" rx="23" ry="48" transform="rotate(27 90 23)"/></g><path d="M0 46h156l-9 66H9z" fill="#c98950" stroke="#483a27" stroke-width="4"/><path d="M8 66h140M11 89h134" stroke="#815732" stroke-width="4"/></g></svg>

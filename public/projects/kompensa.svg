@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#a8c9ed"/>
+<g fill="#233333" font-family="Arial,sans-serif">
+<g transform="rotate(-6 400 250)">
+<rect x="99" y="113" width="620" height="308" rx="20" fill="#769ac3"/>
+<rect x="84" y="96" width="620" height="308" rx="20" fill="#fff7de" stroke="#203748" stroke-width="4"/>
+<path d="M548 99V402" stroke="#738697" stroke-width="3" stroke-dasharray="8 9"/>
+<text x="122" y="164" font-size="26">Kompensa</text><text x="120" y="239" font-size="46" font-weight="bold">Delayed train</text>
+<path d="M145 302h340" stroke="#315a72" stroke-width="8"/><g fill="#d6f68c" stroke="#203748" stroke-width="4"><circle cx="145" cy="302" r="12"/><circle cx="481" cy="302" r="12"/></g>
+<text x="120" y="363" font-size="23">Compensation claim</text>
+<rect x="576" y="161" width="97" height="113" rx="19" fill="#284d64"/><rect x="588" y="178" width="73" height="45" rx="7" fill="#bcdfeb"/><path d="M595 248h13m30 0h13m-51 29-19 31m66-31 20 31m-74-11h64" stroke="#284d64" stroke-width="7"/><path d="M595 248h13m30 0h13" stroke="#ffe991" stroke-width="7"/></g>
+</g>
+</svg>

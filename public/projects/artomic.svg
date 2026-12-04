@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#daeded"/>
+<g fill="#233333" font-family="Arial,sans-serif">
+<g transform="rotate(-5 334 251)">
+<rect x="125" y="83" width="397" height="351" fill="#9ababe"/><rect x="111" y="69" width="397" height="351" fill="#163f43"/><rect x="124" y="82" width="371" height="325" fill="#fbefd9"/><rect x="147" y="105" width="325" height="280" fill="#dfad83"/>
+<circle cx="354" cy="186" r="52" fill="#f6d59c"/><path d="M147 301l104-123 149 207H147z" fill="#714a41"/><path d="M147 342q112-126 325-85v128H147z" fill="#59796e"/><path d="M237 385q106-110 235-95v95z" fill="#2f514b"/></g>
+<g transform="rotate(6 552 320)"><rect x="433" y="277" width="262" height="117" fill="#b59180"/><rect x="427" y="269" width="262" height="117" fill="#ffffff" stroke="#086971" stroke-width="3"/><text x="448" y="318" font-family="Georgia,serif" font-size="37">ARTOMIC</text><text x="449" y="351" font-size="19">Original artworks</text></g>
+</g>
+</svg>

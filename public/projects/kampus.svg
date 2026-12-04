@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#d5e79d"/>
+<g fill="#233333" font-family="Arial,sans-serif">
+<path d="M368 0l30 90 32 65" fill="none" stroke="#345947" stroke-width="22"/>
+<g transform="rotate(-8 396 250)"><rect x="131" y="112" width="553" height="325" rx="30" fill="#9bab71"/><rect x="117" y="98" width="553" height="325" rx="30" fill="#254d40" stroke="#142f27" stroke-width="4"/>
+<rect x="343" y="114" width="96" height="12" rx="6" fill="#b8d48b"/><text x="155" y="208" font-size="62" fill="#eef7cb" font-weight="bold">KAMPUS</text>
+<text x="158" y="251" font-size="25" fill="#d5e8ce">Kinshasa · Student pass</text>
+<rect x="157" y="300" width="163" height="66" rx="33" fill="#e1fd8c"/><path d="M184 333l10 10 18-23" stroke="#254d40" stroke-width="5" fill="none"/><text x="222" y="342" font-size="22">Active</text>
+<path d="M470 325l63-29 65 29-65 30z" fill="#daeeac"/><path d="M494 347v20q37 26 79 0v-20l-40 18z" fill="#a6cb94"/><path d="M597 327v39" stroke="#e9d795" stroke-width="5"/></g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#bbb4e4"/>
+<g transform="rotate(3 400 250)"><rect x="86" y="82" width="623" height="346" rx="18" fill="#9286b5"/><rect x="75" y="69" width="623" height="346" rx="18" fill="#222034"/>
+<g font-family="Arial,sans-serif" fill="#f7f2ff"><text x="115" y="126" font-size="36" font-weight="bold">Reach</text><text x="119" y="181" font-size="22">Campaign overview</text></g>
+<path d="M118 223h518m-518 51h518m-518 51h518m-518 51h518" fill="none" stroke="#524c67" stroke-dasharray="4 7"/>
+<path d="M119 350l78-36 75 13 72-68 80 22 79-60 63 16 70-46" fill="none" stroke="#c5fb71" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="636" cy="191" r="10" fill="#c5fb71"/></g>
+<g transform="translate(477 310) rotate(-7)"><rect x="6" y="9" width="210" height="119" rx="10" fill="#80799b"/><rect width="210" height="119" rx="10" fill="#f8f4ff" stroke="#272438" stroke-width="3"/><text x="20" y="35" font-family="Arial,sans-serif" font-size="20" fill="#272438">Impressions</text><path d="M22 92v-20m26 20V61m26 31V67m26 25V54m26 38V63m26 29V49m26 43V42" stroke="#8772c1" stroke-width="13"/></g></svg>
